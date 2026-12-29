@@ -1,6 +1,6 @@
 # Contribuer à cimetiereTECH
 
-Vous pouvez contribuer sans écrire de code. Une correction de date, une meilleure traduction ou une source plus précise est déjà utile.
+Vous pouvez contribuer sans écrire de code. Une correction de date, une formulation plus précise ou une source plus précise est déjà utile.
 
 ## Signaler une erreur ou proposer un produit
 
@@ -36,6 +36,7 @@ Modifiez `meta.json`, un tableau JSON en UTF-8. Voici un exemple fictif de struc
   "description": "Le lecteur reste utilisable hors ligne après la fin des mises à jour.",
   "motif": "",
   "site": "Assistance Exemple",
+  "credit": "Assistance Exemple",
   "source": "https://example.org/",
   "fiche": "https://example.org/fin-du-support",
   "image": "",
@@ -50,3 +51,13 @@ Ouvrez `index.html` et utilisez « Ouvrir un autre meta.json » pour tester vos 
 ## Droits et attribution
 
 En proposant votre travail original, vous acceptez sa diffusion selon les conditions de [LICENSE](LICENSE) applicables à chaque élément. Vous conservez vos droits d’auteur. Pour un élément tiers, précisez sa provenance, sa licence et les modifications effectuées. Un lien vers une page publique ne suffit pas à autoriser la reproduction de son texte ou de ses images.
+
+## Correction, attribution ou retrait
+
+[Ouvrez une demande](https://github.com/profduweb/cimetiereTECH/issues/new?template=correction-retrait.md) en précisant le produit, le passage visé et la modification souhaitée. Pour une série, indiquez la source commune. Le formulaire est public. Pour une notification formelle de droit d’auteur, voir la [procédure de GitHub](https://docs.github.com/fr/site-policy/content-removal-policies/dmca-takedown-policy).
+
+Lors de l’examen, vérifier la source et les conditions applicables, corriger ou retirer les éléments concernés, puis expliquer la suite donnée dans la demande. Vérifier aussi les références historiques du bloc `extras` et les éventuels fichiers associés. Une modification de la version courante laisse les anciennes versions dans l’historique Git.
+
+## Mise à jour du catalogue
+
+Rédigez une notice originale à partir de faits vérifiables. Consultez [SOURCES.md](SOURCES.md) avant tout import. Renseignez `credit` et, pour Killed by AI, `licence_source` avec le lien CC BY 4.0. Conservez les avis applicables. Pour intégrer les changements, lancez `python3 scripts/synchroniser.py` depuis la racine avec Python 3.9 ou plus récent. Vérifiez la fiche et son export, puis incluez les deux fichiers synchronisés dans le commit.

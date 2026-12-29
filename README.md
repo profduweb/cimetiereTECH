@@ -24,6 +24,8 @@ Une fin de fabrication, une fermeture de service et une fin de support sont troi
 - **Contenus originaux** — [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr), avec attribution et indication des modifications.
 - **Éléments tiers** — leurs propres conditions continuent de s’appliquer. Instrument Serif, Inter et JetBrains Mono sont distribuées sous SIL Open Font License 1.1. Les avis figurent dans [public/fonts](public/fonts).
 
-Le catalogue rassemble notamment des données de [Killed by Google](https://killedbygoogle.com/), [Microsoft Graveyard](https://microsoftgraveyard.com/), [Killed by AI](https://killedbyai.net/) et [NVIDIA](https://www.nvidia.com/en-us/drivers/unix/legacy-gpu/). Les descriptions issues de Killed by AI ont été adaptées en français sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Les liens d’origine figurent dans les fiches et en pied de page. Les droits sur ces sources ne sont pas modifiés par la licence du projet.
+Le catalogue rassemble notamment des données de [Killed by Google](https://killedbygoogle.com/), [Microsoft Graveyard](https://microsoftgraveyard.com/), [Killed by AI](https://killedbyai.net/) et [NVIDIA](https://www.nvidia.com/en-us/drivers/unix/legacy-gpu/). Les données issues de Killed by AI ont été adaptées en français sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Les liens d’origine figurent dans les fiches et en pied de page. Les droits sur ces sources ne sont pas modifiés par la licence du projet.
 
 Consultez [LICENSE](LICENSE) pour connaître le périmètre des autorisations. Pour toute demande d’utilisation commerciale du travail original, contactez les titulaires concernés avant utilisation.
+
+[Sources, crédits et conditions de réutilisation](SOURCES.md) · [Demander une correction ou un retrait](https://github.com/profduweb/cimetiereTECH/issues/new?template=correction-retrait.md)
