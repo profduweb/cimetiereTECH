@@ -54,11 +54,11 @@ body{margin:0;font:14px/1.55 var(--font-sans);color:var(--text-lead);font-varian
 body:before{content:'';position:fixed;inset:0;background:url(public/images/texture-pcb-sol.jpg) center/cover;opacity:.07;mix-blend-mode:luminosity;pointer-events:none;z-index:-1}
 h1,h2,h3,p,dl,dd{margin:0}
 h1,h2,h3{font:400 36px/1.1 var(--font-serif);color:var(--text-ivory);overflow-wrap:anywhere}
-button,input,select,footer label,dialog a{font:inherit;color:inherit;border:1px solid var(--border-strong);background:var(--bg-abyss);border-radius:8px;padding:10px 13px;min-width:0}
-button,select,summary,footer label{cursor:pointer}
-button:hover:not(:disabled),select:hover,dialog a:hover,footer label:hover{border-color:var(--border-brass);color:var(--text-ivory)}
+button,input,select,dialog a{font:inherit;color:inherit;border:1px solid var(--border-strong);background:var(--bg-abyss);border-radius:8px;padding:10px 13px;min-width:0}
+button,select,summary{cursor:pointer}
+button:hover:not(:disabled),select:hover,dialog a:hover{border-color:var(--border-brass);color:var(--text-ivory)}
 button:disabled{opacity:.45;cursor:default}
-:focus-visible,footer label:focus-within{outline:2px solid #edc780;outline-offset:2px}
+:focus-visible{outline:2px solid #edc780;outline-offset:2px}
 button[aria-pressed=true]{border-color:var(--border-brass);background:var(--accent-brass-glow);box-shadow:0 0 14px #b89b5e12;color:#f0d297}
 .hero{background:linear-gradient(180deg,#121618bd,#12161847 48%,#121618),radial-gradient(ellipse at center,#0b1013df 0%,#10151980 45%,transparent 76%),url(public/images/hero-cimetiere-tech.jpg) center 35%/cover no-repeat;text-align:center;padding:63px 16px 45px;text-shadow:0 2px 8px #000}
 small{font:500 11px/1.7 var(--font-mono);letter-spacing:.15em;color:var(--accent-brass)}
@@ -121,7 +121,7 @@ a{color:#d9bd87;text-underline-offset:4px;overflow-wrap:anywhere}
 #refSearch{margin:12px auto}
 details{border-bottom:1px solid var(--border-subtle);padding:12px 0}
 ul{max-height:350px;overflow:auto;line-height:2}
-#file{position:absolute;opacity:0;width:1px;height:1px;padding:0}
+
 dialog{width:min(610px,94%);max-height:90dvh;border-radius:14px;background:var(--surface-card);color:var(--text-lead);border:1px solid var(--border-strong);padding:26px}
 dialog::backdrop{background:#030607bd;backdrop-filter:blur(8px)}
 #close{float:right;padding:1px 10px;font-size:23px}

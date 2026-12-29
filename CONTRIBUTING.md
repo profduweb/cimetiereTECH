@@ -46,7 +46,7 @@ Modifiez `meta.json`, un tableau JSON en UTF-8. Voici un exemple fictif de struc
 
 Utilisez `AAAA`, `AAAA-MM` ou `AAAA-MM-JJ`. Laissez une chaîne vide si la date est inconnue. Conservez les champs propres à chaque fiche, notamment les identifiants de modèles et de matériel.
 
-Ouvrez `index.html` et utilisez « Ouvrir un autre meta.json » pour tester vos données. Cette action ne modifie pas la copie embarquée. Pour une contribution portant sur les données seules, proposez uniquement le changement dans `meta.json`. La personne qui intègre la contribution devra synchroniser la copie embarquée dans `index.html` avant publication.
+Pour tester vos données localement, lancez `python3 scripts/synchroniser.py` puis ouvrez `index.html`. Pour une contribution portant sur les données seules, proposez uniquement le changement dans `meta.json`. La personne qui intègre la contribution devra synchroniser la copie embarquée dans `index.html` avant publication.
 
 ## Droits et attribution
 

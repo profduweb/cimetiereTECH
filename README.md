@@ -14,7 +14,7 @@ La consultation fonctionne hors ligne. Les liens externes nécessitent Internet.
 
 ## Comprendre les données
 
-Le fichier [meta.json](meta.json) contient le catalogue. La page en embarque une copie pour fonctionner sans serveur. Utilisez « Ouvrir un autre meta.json » en pied de page pour essayer un fichier modifié.
+Le fichier [meta.json](meta.json) contient le catalogue. La page en embarque une copie pour fonctionner sans serveur.
 
 Une fin de fabrication, une fermeture de service et une fin de support sont trois événements différents. Certaines dates sont approximatives ou absentes. Les statistiques de durée excluent les dates inexploitables. Les retraits annoncés peuvent être reportés.
 
